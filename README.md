@@ -109,6 +109,3 @@ npm run release:preflight
 
 لا تطبّق مجلد migrations القديم كاملًا على قاعدة موجودة. السلسلة المعتمدة وفحص adoption موثقان في دليل DevOps. الرجوع لكود Worker/Pages **لا يعيد D1 أو R2 أو Durable Objects**.
 
-## تطبيق Flutter (مولد الأكواد)
-
-راجع مجلد `subscription_generator` لتطبيق إدارة الاشتراكات.
